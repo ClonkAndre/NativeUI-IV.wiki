@@ -4,7 +4,7 @@
 NativeUI IV is a ScriptHookDotNet based library to easily create your own Rockstar-like menus for GTA IV.
 
 ### Where do i start?
-If you want to start developing, take a look at our Getting Started page.
+If you want to start developing, take a look at our [Getting Started](https://github.com/ClonkAndre/NativeUI-IV/wiki/Getting-Started) page.
 
 ### NativeUI features
 * Create simple buttons, checkboxes or lists.
