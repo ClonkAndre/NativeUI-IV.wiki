@@ -72,4 +72,4 @@ Now you just need to put the following things in its corresponding methods:
 * **NativeUI.Menu.ProcessKeyPress(e)** goes into your KeyDown method.
 
 ## Example script
-Here is a example script.
+You can view our example script [here](https://github.com/ClonkAndre/NativeUI-IV/blob/main/Example.cs).
