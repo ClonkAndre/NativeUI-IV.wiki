@@ -69,7 +69,9 @@ You have successfully created a menu and added a item to it.
 Now you just need to put the following things in its corresponding methods:
 * **NativeUI.Menu.ProcessController()** goes into your Tick method.
 * **NativeUI.Menu.ProcessDrawing(e)** goes into your PerFrameDrawing method.
-* **NativeUI.Menu.ProcessKeyPress(e)** goes into your KeyDown method.
+* **NativeUI.Menu.ProcessKeyPress(e)** goes into your KeyDown method.  
+
+If you want to capture the key presses earlier then the menu, put **NativeUI.Menu.ProcessKeyPress(e)** at the end of your KeyDown method.
 
 ## Example script
 You can view our example script [here](https://github.com/ClonkAndre/NativeUI-IV/blob/main/Example.cs).
