@@ -1,5 +1,5 @@
 # Welcome to the NativeUI-IV wiki!
-### Current Version: 0.5
+### Current version of NativeUI: 0.5
 
 ### What is NativeUI IV?
 NativeUI IV is a ScriptHookDotNet based library to easily create your own Rockstar-like menus for GTA IV.
