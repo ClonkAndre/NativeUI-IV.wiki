@@ -53,12 +53,12 @@ Dim menu1 as UIMenu = new UIMenu("Title", "Description")
 You need to create a new **Texture** object.
 ### C# example
 `
-var texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"));
+var texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"));  
 var menu1 = new UIMenu("Title", "Description", texture);
 `
 ### VB.NET example
 `
-Dim texture as Texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"))
+Dim texture as Texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"))  
 Dim menu1 as UIMenu = new UIMenu("Title", "Description", texture)
 `  
 
@@ -66,12 +66,12 @@ Dim menu1 as UIMenu = new UIMenu("Title", "Description", texture)
 You need to create a new **Image** object.
 ### C# example
 `
-var image = Image.FromFile("PATH_TO_YOUR_FILE");
+var image = Image.FromFile("PATH_TO_YOUR_FILE");  
 var menu1 = new UIMenu("Title", "Description", image);
 `
 ### VB.NET example
 `
-Dim image as Image = Image.FromFile("PATH_TO_YOUR_FILE")
+Dim image as Image = Image.FromFile("PATH_TO_YOUR_FILE")  
 Dim menu1 as UIMenu = new UIMenu("Title", "Description", image)
 `  
 
