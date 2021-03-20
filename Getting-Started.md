@@ -52,28 +52,20 @@ Dim menu1 as UIMenu = new UIMenu("Title", "Description")
 ### Menu with a static image
 You need to create a new **Texture** object.
 ### C# example
-`
-var texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"));  
-var menu1 = new UIMenu("Title", "Description", texture);
-`
+`var texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"));`
+`var menu1 = new UIMenu("Title", "Description", texture);`
 ### VB.NET example
-`
-Dim texture as Texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"))  
-Dim menu1 as UIMenu = new UIMenu("Title", "Description", texture)
-`  
+`Dim texture as Texture = new Texture(System.IO.File.ReadAllBytes("PATH_TO_YOUR_FILE"))`
+`Dim menu1 as UIMenu = new UIMenu("Title", "Description", texture)`
 
 ### Menu with a animated image
 You need to create a new **Image** object.
 ### C# example
-`
-var image = Image.FromFile("PATH_TO_YOUR_FILE");  
-var menu1 = new UIMenu("Title", "Description", image);
-`
+`var image = Image.FromFile("PATH_TO_YOUR_FILE");`
+`var menu1 = new UIMenu("Title", "Description", image);`
 ### VB.NET example
-`
-Dim image as Image = Image.FromFile("PATH_TO_YOUR_FILE")  
-Dim menu1 as UIMenu = new UIMenu("Title", "Description", image)
-`  
+`Dim image as Image = Image.FromFile("PATH_TO_YOUR_FILE")`
+`Dim menu1 as UIMenu = new UIMenu("Title", "Description", image)`
 
 (I recommend you to put the codes shown above outside of your methods inorder to access your menu everywhere in your class)
 
