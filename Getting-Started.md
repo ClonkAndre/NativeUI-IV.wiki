@@ -25,11 +25,11 @@ The settings shown above are optimized to work with a NumPad.
 If you want to use your arrow keys instead, these are the names for each arrow key: UP, DOWN, LEFT, RIGHT
 
 There are also 5 more options available:  
-**UIMenu.Options.disablePhoneWhenMenuIsOpened** : This disables the phone.  
-**UIMenu.Options.enableControllerSupport** : This allows the user to navigate through the menu with a controller.  
-**UIMenu.Options.enableMenuSounds** : This enables sounds for the menu.  
-**UIMenu.Options.AnimatedBannerFrameRate** : This sets the frame rate wich the animated banner should run at.  
-**UIMenu.Options.disablePlayerMovementWhenMenuIsOpened** : This will disable the players movement and the phone if the menu is opened. **Warning:** If the player drives a vehicle and he opens the menu, this option will instantly stop the vehicle!  
+`UIMenu.Options.disablePhoneWhenMenuIsOpened`  : This disables the phone.  
+`UIMenu.Options.enableControllerSupport`  : This allows the user to navigate through the menu with a controller.  
+`UIMenu.Options.enableMenuSounds`  : This enables sounds for the menu.  
+`UIMenu.Options.AnimatedBannerFrameRate`  : This sets the frame rate wich the animated banner should run at.  
+`UIMenu.Options.disablePlayerMovementWhenMenuIsOpened` : This will disable the players movement and the phone if the menu is opened. **Warning:** If the player drives a vehicle and he opens the menu, this option will instantly stop the vehicle!  
 
 ## 1. Creating your first menu
 Now it's time to create your first menu!
