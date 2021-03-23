@@ -25,7 +25,7 @@ The settings shown above are optimized to work with a NumPad.
 If you want to use your arrow keys instead, these are the names for each arrow key: UP, DOWN, LEFT, RIGHT
 
 There are also 5 more options available:  
-`UIMenu.Options.disablePhoneWhenMenuIsOpened`  : This disables the phone.  
+`UIMenu.Options.disablePhoneWhenMenuIsOpened`  : This disables the phone (Best for Arrow Keys navigation).  
 `UIMenu.Options.enableControllerSupport`  : This allows the user to navigate through the menu with a controller.  
 `UIMenu.Options.enableMenuSounds`  : This enables sounds for the menu.  
 `UIMenu.Options.AnimatedBannerFrameRate`  : This sets the frame rate wich the animated banner should run at.  
