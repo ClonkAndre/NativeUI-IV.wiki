@@ -101,5 +101,6 @@ Now you just need to put the following things in its corresponding methods:
 
 If you want to capture the key presses earlier then the menu, put **UIMenu.ProcessKeyPress(e)** at the end of your KeyDown method.
 
-## Example script
-You can view our example script [here](https://github.com/ClonkAndre/NativeUI-IV/blob/main/Example.cs) (C# only).
+## Example scripts
+[C# example](https://github.com/ClonkAndre/NativeUI-IV/blob/main/C%23%20example/Example.cs)
+[VB.NET example](https://github.com/ClonkAndre/NativeUI-IV/blob/main/VB.NET%20example/Example.vb)
