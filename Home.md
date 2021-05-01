@@ -14,5 +14,5 @@ If you want to start developing, take a look at our [Getting Started](https://gi
 * Event-based callbacks.
 
 ### Other links
-[NativeUI](https://gtaforums.com/topic/965117-nativeui-for-grand-theft-auto-iv/) on gtaforums.com
+[NativeUI](https://gtaforums.com/topic/965117-nativeui-for-grand-theft-auto-iv/) on gtaforums.com  
 [NativeUI](https://www.gtainside.com/gta4/tools/156532-nativeui-iv/) on gtainside.com
